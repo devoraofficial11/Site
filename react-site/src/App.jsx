@@ -16,8 +16,16 @@ export default function App() {
       <Hero /><About /><Projects />
       <Testimonials /><Services /><Pricing />
       <section id="faq" className="section faq">
+        <div className="container section-title">
+          <span className="description-title">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Answers to common questions about our web development, custom software, and SEO services</p>
+        </div>
         <div className="container"><div className="row justify-content-center"><div className="col-lg-10"><div className="faq-container">
-          <details className="faq-item"><summary>How can I direct contact Devora?</summary><div className="faq-content"><p>For any inquiries or support, contact <a href="mailto:devoraofficial11@gmail.com">devoraofficial11@gmail.com</a> or call +91 9428691316.</p></div></details>
+          <details className="faq-item"><summary>How can I directly contact Devora?</summary><div className="faq-content"><p>For any inquiries, project quotes, or support, email <a href="mailto:devoraofficial11@gmail.com">devoraofficial11@gmail.com</a>, call or WhatsApp <a href="tel:+919428691316">+91 94286 91316</a>, or submit the <a href="#contact">contact form</a> on devoratech.co.in.</p></div></details>
+          <details className="faq-item"><summary>What web and software development services does Devora offer?</summary><div className="faq-content"><p>Devora builds responsive business websites, custom ERP and CRM software, healthcare and billing applications, iOS and Android mobile apps, website redesigns, graphic design, and technical SEO services.</p></div></details>
+          <details className="faq-item"><summary>How much does a website or custom software project cost?</summary><div className="faq-content"><p>Business websites start from ₹15,000, Website + Custom Software plans start from ₹40,000, and full-fledged Custom ERP or CRM systems start from ₹60,000, tailored to your final requirements.</p></div></details>
+          <details className="faq-item"><summary>Are Devora websites SEO-friendly and mobile responsive?</summary><div className="faq-content"><p>Yes. Every website we build includes mobile-friendly responsive design, fast Core Web Vitals optimization, clean semantic HTML, and essential on-page SEO fundamentals out of the box.</p></div></details>
           <details className="faq-item"><summary>Do you provide ongoing support and maintenance services?</summary><div className="faq-content"><p>Yes, we offer post-launch support including website maintenance, security updates, content management, and performance optimization.</p></div></details>
         </div></div></div></div>
       </section>

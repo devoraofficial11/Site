@@ -1,0 +1,25 @@
+# Devora (Devora Tech)
+
+> Devora is an IT solutions, web development, and custom software agency in India helping businesses build fast websites, custom ERP/CRM systems, mobile applications, and search-optimized digital products.
+
+- Website: https://devoratech.co.in/
+- Email: devoraofficial11@gmail.com
+- Phone / WhatsApp: +91 94286 91316
+
+## Core Services
+- Web & Software Development: Responsive business websites and tailored web applications.
+- Custom ERP & CRM Systems: Workflow automation, role-based access, reporting dashboards, and custom integrations.
+- Mobile App Development: Cross-platform iOS and Android applications.
+- SEO Services: Technical SEO, on-page optimization, Core Web Vitals, and organic search growth.
+- Website Re-Design & Graphic Design: Modern UI/UX overhauls and visual branding.
+
+## Starting Pricing (INR)
+- Business Website: Starting from ₹15,000 (up to 5 pages, mobile-friendly design, essential on-page SEO, contact form setup).
+- Website + Custom Software: Starting from ₹40,000 (business website, custom admin dashboard, workflow features, integration, handover).
+- Custom ERP / CRM: Starting from ₹60,000 (custom ERP/CRM modules, role-based permissions, workflow automation, dashboards, integrations).
+
+## Selected Work
+- Kalpataru Polypack (https://kalpack.in/) – Website re-design with 70% improved performance.
+- Shri Bhagwati Poly Pack (https://shribhagwatipolypack.in/) – Product-focused business website.
+- Rishi Ayurveda – Custom ERP software boosting productivity by 50%.
+- Healthcare & Business Software Suite – Hospital Website, Appointment Booking, Patient Management System, Billing Software, Pharmacy Inventory Management, and E-Pharmacy.

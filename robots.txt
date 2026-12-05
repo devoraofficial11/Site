@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-Sitemap: https://devora.live/sitemap.xml
+Disallow: /react-site/
 
+Sitemap: https://devoratech.co.in/sitemap.xml

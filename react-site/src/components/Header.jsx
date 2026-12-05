@@ -3,14 +3,17 @@ import { useEffect, useRef, useState } from 'react';
 const links = [['hero', 'Home'], ['about', 'About'], ['our-projects', 'Projects'], ['services', 'Services'], ['pricing', 'Pricing'], ['contact', 'Contact']];
 
 export default function Header() {
-  const [theme, setTheme] = useState(document.documentElement.dataset.theme || 'light');
+  const [theme, setTheme] = useState('light');
   const [menu, setMenu] = useState(false);
-  const [mobileViewport, setMobileViewport] = useState(() => window.matchMedia('(max-width: 1199px)').matches);
+  const [mobileViewport, setMobileViewport] = useState(false);
   const [active, setActive] = useState('hero');
   const menuButton = useRef(null);
   const navigation = useRef(null);
   const explicit = useRef(false);
   useEffect(() => {
+    const initial = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+    setTheme(initial);
+    setMobileViewport(window.matchMedia('(max-width: 1199px)').matches);
     try { explicit.current = ['light', 'dark'].includes(localStorage.getItem('devora-theme')); } catch { /* Storage may be disabled. */ }
     const storage = (event) => {
       if (event.key !== 'devora-theme' && event.key !== null) return;
@@ -35,7 +38,7 @@ export default function Header() {
     document.documentElement.dataset.theme = theme;
     document.documentElement.dataset.bsTheme = theme;
     document.documentElement.style.colorScheme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0c1515' : '#ffffff');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0c1515' : '#0ea28e');
   }, [theme]);
   useEffect(() => {
     document.body.classList.toggle('mobile-nav-active', menu);
@@ -86,14 +89,14 @@ export default function Header() {
     <div className="container position-relative d-flex align-items-center justify-content-between">
       <a href="#hero" className="logo d-flex align-items-center me-auto me-xl-0" onClick={closeMenu}>
         <picture><source type="image/avif" srcSet="./assets/img/logo.36x36.avif"/><source type="image/webp" srcSet="./assets/img/logo.36x36.webp"/><img src="./assets/img/logo.36x36.png" alt="" width="36" height="36"/></picture>
-        <h1 className="sitename">Devora</h1>
+        <span className="sitename">Devora</span>
       </a>
       <nav ref={navigation} id="navmenu" className={`navmenu${menu ? ' is-open' : ''}`} aria-label="Main navigation" onClick={closeFromBackdrop} onKeyDown={keepFocusInMenu}>
         <ul aria-hidden={!menu && mobileViewport ? true : undefined} inert={!menu && mobileViewport ? true : undefined}>{links.map(([id, label]) => <li key={id}><a href={`#${id}`} className={active === id ? 'active' : undefined} aria-current={active === id ? 'location' : undefined} onClick={closeMenu}>{label}</a></li>)}</ul>
         <button ref={menuButton} type="button" className={`mobile-nav-toggle d-xl-none bi bi-${menu ? 'x' : 'list'}`} aria-expanded={menu} aria-controls="navmenu" aria-label={menu ? 'Close menu' : 'Open menu'} onClick={toggleMenu}/>
       </nav>
       <div className="header-utilities">
-        <button className="theme-toggle" onClick={toggleTheme} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`} title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}><i aria-hidden="true" className={`bi bi-${theme === 'dark' ? 'sun' : 'moon-stars'}`} /></button>
+        <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`} title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}><i aria-hidden="true" className={`bi bi-${theme === 'dark' ? 'sun' : 'moon-stars'}`} /></button>
         <a id="btn-getstarted" className="btn-getstarted" href="https://wa.me/919428691316?text=I%20want%20to%20discuss%20a%20project" onClick={handleGetStarted}>Get Started</a>
       </div>
     </div>

@@ -2,7 +2,6 @@ export default function Pricing() {
 return (
 <section id="pricing" className="pricing section">
 
-      
       <div className="container section-title">
         <span className="description-title">Pricing</span>
         <h2>Pricing</h2>
@@ -23,10 +22,10 @@ return (
               </div>
 
               <ul className="feature-list list-unstyled mb-4">
-                <li><i className="bi bi-check-circle"></i> Up to 5 pages</li>
-                <li><i className="bi bi-check-circle"></i> Mobile-friendly design</li>
-                <li><i className="bi bi-check-circle"></i> Essential on-page SEO</li>
-                <li><i className="bi bi-check-circle"></i> Contact form setup</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Up to 5 pages</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Mobile-friendly design</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Essential on-page SEO</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Contact form setup</li>
               </ul>
 
               <div className="cta">
@@ -37,7 +36,7 @@ return (
 
           <div className="col-lg-4">
             <article className="price-card featured h-100 position-relative">
-              <div className="ribbon"><i className="bi bi-star-fill"></i> Popular</div>
+              <div className="ribbon"><i className="bi bi-star-fill" aria-hidden="true"></i> Popular</div>
 
               <div className="card-head">
                 <span className="badge-title">Website + Custom Software</span>
@@ -47,11 +46,11 @@ return (
               </div>
 
               <ul className="feature-list list-unstyled mb-4">
-                <li><i className="bi bi-check-circle"></i> Business website and responsive design</li>
-                <li><i className="bi bi-check-circle"></i> Custom admin dashboard</li>
-                <li><i className="bi bi-check-circle"></i> Software features matched to your workflow</li>
-                <li><i className="bi bi-check-circle"></i> Website and software integration</li>
-                <li><i className="bi bi-check-circle"></i> Setup and handover</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Business website and responsive design</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Custom admin dashboard</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Software features matched to your workflow</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Website and software integration</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Setup and handover</li>
               </ul>
 
               <div className="cta">
@@ -69,12 +68,12 @@ return (
               </div>
 
               <ul className="feature-list list-unstyled mb-4">
-                <li><i className="bi bi-check-circle"></i> Custom ERP or CRM modules</li>
-                <li><i className="bi bi-check-circle"></i> Role-based access and permissions</li>
-                <li><i className="bi bi-check-circle"></i> Workflow automation</li>
-                <li><i className="bi bi-check-circle"></i> Reports and business dashboards</li>
-                <li><i className="bi bi-check-circle"></i> Integrations scoped to your needs</li>
-                <li><i className="bi bi-check-circle"></i> Implementation and handover</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Custom ERP or CRM modules</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Role-based access and permissions</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Workflow automation</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Reports and business dashboards</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Integrations scoped to your needs</li>
+                <li><i className="bi bi-check-circle" aria-hidden="true"></i> Implementation and handover</li>
               </ul>
 
               <div className="cta">

@@ -1,6 +1,13 @@
 import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 import App from './App.jsx';
 import './theme.css';
 
-createRoot(document.getElementById('root')).render(<StrictMode><App /></StrictMode>);
+const rootElement = document.getElementById('root');
+const app = <StrictMode><App /></StrictMode>;
+
+if (rootElement.firstElementChild) {
+  hydrateRoot(rootElement, app);
+} else {
+  createRoot(rootElement).render(app);
+}

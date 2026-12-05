@@ -1,0 +1,17 @@
+{
+  "name": "Devora – IT Solutions, Web & Custom Software Agency",
+  "short_name": "Devora",
+  "description": "Devora is an IT solutions agency in India building business websites, custom ERP/CRM software, mobile apps, and SEO strategies.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea28e",
+  "icons": [
+    {
+      "src": "/assets/img/logo.png",
+      "sizes": "584x584",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

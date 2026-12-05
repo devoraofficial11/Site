@@ -89,7 +89,11 @@ section { scroll-margin-top: 90px; }
 .header .container { min-height: 44px; }
 .header-utilities .btn-getstarted { white-space: nowrap; }
 .header .logo img { flex: 0 0 auto; }
-.header .logo .sitename { white-space: nowrap; }
+.header .logo .sitename { font-family: var(--heading-font); font-size: 30px; margin: 0; font-weight: 500; color: var(--heading-color); white-space: nowrap; }
+.about .main-image-container .overlay-card .card-content h3 { margin-bottom: 0.5rem; font-size: 1.125rem; color: var(--heading-color); }
+.contact .content h3 { font-weight: 700; line-height: 1.2; }
+.contact .contact-info .info-item a { color: var(--default-color); text-decoration: none; overflow-wrap: anywhere; }
+.contact .contact-info .info-item a:hover { color: var(--accent-color); }
 body:not(.scrolled) .header { background-color: transparent; box-shadow: none; }
 .scrolled .header { --background-color: var(--surface-color); background-color: var(--surface-color); color: var(--default-color); }
 :root[data-theme="dark"] .header { --nav-color: var(--default-color); }
@@ -150,10 +154,10 @@ body, .header, .footer, .project-card, .contact-form, .price-card, .testimonial-
   .contact .section-title { padding-inline: 8px; }
   .contact .section-title p { max-width: 34rem; margin-inline: auto; }
   .contact .content { min-width: 0; }
-  .contact .content h2 { font-size: clamp(1.8rem, 7vw, 2.25rem); }
+  .contact .content h2, .contact .content h3 { font-size: clamp(1.8rem, 7vw, 2.25rem); }
   .contact .content .lead { font-size: 1.05rem; line-height: 1.6; }
   .contact .contact-info .info-item { align-items: flex-start; font-size: 1rem; line-height: 1.5; }
-  .contact .contact-info .info-item span { min-width: 0; overflow-wrap: anywhere; }
+  .contact .contact-info .info-item span, .contact .contact-info .info-item a { min-width: 0; overflow-wrap: anywhere; }
 
   .footer .footer-contact { margin-top: 4px; text-align: left !important; }
   .footer .footer-contact h4 { text-align: left; }
