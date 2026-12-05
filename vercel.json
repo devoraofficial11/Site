@@ -3,14 +3,14 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.devoratech.co.in"
         }
       ],
-      "destination": "https://devoratech.co.in/:path*",
+      "destination": "https://devoratech.co.in/:path",
       "permanent": true
     }
   ],
@@ -51,7 +51,7 @@
       ]
     },
     {
-      "source": "/react-site/(.*)",
+      "source": "/react-site(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
